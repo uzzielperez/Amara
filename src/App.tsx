@@ -6,15 +6,15 @@ import Home from './pages/Home';
 import History from './pages/History';
 import Settings from './pages/Settings';
 import Footer from './components/Footer';
-import { BackgroundAnimation } from './components/BackgroundAnimation';
+import KintsugiBackground from './components/KintsugiBackground';
 import GlobalPaywallModal from './components/GlobalPaywallModal';
 import { HomeIcon, ListCollapse, SettingsIcon } from 'lucide-react';
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen flex flex-col relative overflow-hidden bg-gradient-to-br from-indigo-950 via-purple-900 to-violet-800">
-        <BackgroundAnimation />
+      <div className="min-h-screen flex flex-col relative overflow-hidden bg-black">
+        <KintsugiBackground />
         <GlobalPaywallModal />
         <Navbar />
         <main className="flex-grow flex items-center justify-center p-4 relative z-10">
